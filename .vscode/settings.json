@@ -1,4 +1,8 @@
 {
+    // Run the TypeScript 7 extension (TypeScriptTeam.native-preview) on this project's tsrs.
+    "js/ts.experimental.useTsgo": true,
+    "js/ts.tsdk.path": "./node_modules/tsrs/tsdk",
+
     "eslint.enable": false,
     "biome.enabled": false,
     "dprint.experimentalLsp": false,
