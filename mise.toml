@@ -14,4 +14,4 @@ run = "prettier --write ."
 
 [tasks.typecheck]
 description = "Typecheck the entire project"
-run = "tsgo --noEmit"
+run = "tsrs --noEmit"
